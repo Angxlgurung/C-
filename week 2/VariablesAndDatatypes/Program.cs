@@ -5,8 +5,8 @@
         static void Main()
         {
             // ---- Task 1: variables and interpolated strings ----
-            string userName = "Sita";          // change to your own name
-            int luckyNumber = 7;
+            string userName = "Angel";         
+            int luckyNumber = 3;
             Console.WriteLine($"Hello, {userName}! Your lucky number is {luckyNumber}.");
 
             Console.WriteLine();
@@ -70,7 +70,7 @@
             Console.WriteLine();
 
             // ---- Task 5: DateTime and TimeSpan ----
-            DateTime birthDate = new DateTime(2004, 3, 15);   // change to your own birth date
+            DateTime birthDate = new DateTime(2006, 5, 26);   // change to your own birth date
             DateTime today = DateTime.Now;
             TimeSpan ageSpan = today - birthDate;
             int years = (int)(ageSpan.TotalDays / 365.25);
@@ -84,10 +84,10 @@
             Console.WriteLine();
 
             // ---- Task 6: List<T> and Dictionary<K,V> ----
-            List<string> fruits = new() { "Apple", "Mango", "Banana" };
+            List<string> fruits = new() { "Kiwi", "Strawberry", "Pineapple" };
 
-            fruits.Add("Orange");
-            fruits.Remove("Mango");
+            fruits.Add("Kiwi");
+            fruits.Remove("Strawberry");
 
             foreach (string fruit in fruits)
             {
@@ -96,12 +96,12 @@
 
             Dictionary<int, string> byId = new Dictionary<int, string>
             {
-                { 1, "Apple" },
-                { 2, "Mango" },
-                { 3, "Banana" }
+                { 1, "Kiwi" },
+                { 2, "Pineapple" },
+                { 3, "Strawberry" }
             };
 
-            byId.Add(4, "Orange");
+            byId.Add(4, "Mango");
 
             foreach (KeyValuePair<int, string> pair in byId)
             {

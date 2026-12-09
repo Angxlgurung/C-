@@ -20,6 +20,9 @@
             Console.WriteLine($"College       : {college}");
             Console.WriteLine($"Course        : {course}");
             Console.WriteLine($"Year of Study : {yearOfStudy}");
+
+            MotivationalQuote quote = new MotivationalQuote("Success is the sum of small efforts repeated daily.");
+            quote.PrintQuote();
         }
     }
 }
